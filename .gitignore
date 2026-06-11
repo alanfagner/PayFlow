@@ -1,0 +1,37 @@
+# Xcode
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+xcuserdata/
+.DS_Store
+
+# Build
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# CocoaPods (se usado no futuro)
+Pods/
+Podfile.lock
+
+# Carthage (se usado no futuro)
+Carthage/Build/
+
+# Fastlane (se usado no futuro)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Arquivos de configuração de ambiente
+*.env
+Secrets.swift
